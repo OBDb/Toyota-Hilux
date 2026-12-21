@@ -4,11 +4,11 @@ test_cases:
     HILUX_INJ_VOLUME_TOT: -1.88317
   response: 7080562112F7FA0
 - expected_values:
-    HILUX_INJ_VOLUME_TOT: 15
+    HILUX_INJ_VOLUME_TOT: 19.99155
   response: 7080562112F8400
 - expected_values:
-    HILUX_INJ_VOLUME_TOT: 15
+    HILUX_INJ_VOLUME_TOT: 29.87424
   response: 7080562112F85FA
 - expected_values:
-    HILUX_INJ_VOLUME_TOT: 15
+    HILUX_INJ_VOLUME_TOT: 53.17472
   response: 7080562112F8AA3

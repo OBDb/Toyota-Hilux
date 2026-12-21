@@ -184,25 +184,25 @@
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "112C"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021], "from": 2023 },
   "signals": [
-    {"id": "HILUX_INJ_VOLUME_TGT", "path": "Engine", "fmt": { "len": 16, "max": 15, "mul": 19531, "div": 1000000, "unit": "unknown" }, "name": "Injection volume - target"}
+    {"id": "HILUX_INJ_VOLUME_TGT", "path": "Engine", "fmt": { "len": 16, "max": 1279, "mul": 19531, "div": 1000000, "unit": "unknown" }, "name": "Injection volume - target"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "112F"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021], "from": 2023 },
   "signals": [
-    {"id": "HILUX_INJ_VOLUME_TOT", "path": "Engine", "fmt": { "len": 16, "max": 15, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Injection volume total"}
+    {"id": "HILUX_INJ_VOLUME_TOT", "path": "Engine", "fmt": { "len": 16, "max": 639, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Injection volume total"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "1131"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021], "from": 2023 },
   "signals": [
-    {"id": "HILUX_CYL_1_INJ_VOLUME", "path": "Engine", "fmt": {           "len": 16, "max": 15, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 1 injection volume"},
-    {"id": "HILUX_CYL_2_INJ_VOLUME", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 15, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 2 injection volume"},
-    {"id": "HILUX_CYL_3_INJ_VOLUME", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 15, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 3 injection volume"},
-    {"id": "HILUX_CYL_4_INJ_VOLUME", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 15, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 4 injection volume"}
+    {"id": "HILUX_CYL_1_INJ_VOLUME", "path": "Engine", "fmt": {           "len": 16, "max": 639, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 1 injection volume"},
+    {"id": "HILUX_CYL_2_INJ_VOLUME", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 639, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 2 injection volume"},
+    {"id": "HILUX_CYL_3_INJ_VOLUME", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 639, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 3 injection volume"},
+    {"id": "HILUX_CYL_4_INJ_VOLUME", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 639, "min": -640, "mul": 19531, "div": 1000000, "add": -640, "unit": "unknown" }, "name": "Cylinder 4 injection volume"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "113C"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021], "from": 2023 },
   "signals": [
-    {"id": "HILUX_FUEL_P_1", "path": "Fuel", "fmt": {           "len": 16, "max": 50000, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 1"},
-    {"id": "HILUX_FUEL_P_2", "path": "Fuel", "fmt": {"bix": 16, "len": 16, "max": 50000, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 2"},
-    {"id": "HILUX_FUEL_P_3", "path": "Fuel", "fmt": {"bix": 32, "len": 16, "max": 50000, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 3"},
-    {"id": "HILUX_FUEL_P_4", "path": "Fuel", "fmt": {"bix": 48, "len": 16, "max": 50000, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 4"}
+    {"id": "HILUX_FUEL_P_1", "path": "Fuel", "fmt": {           "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 1"},
+    {"id": "HILUX_FUEL_P_2", "path": "Fuel", "fmt": {"bix": 16, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 2"},
+    {"id": "HILUX_FUEL_P_3", "path": "Fuel", "fmt": {"bix": 32, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 3"},
+    {"id": "HILUX_FUEL_P_4", "path": "Fuel", "fmt": {"bix": 48, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Fuel pressure 4"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "113E"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021], "from": 2023 },
   "signals": [
