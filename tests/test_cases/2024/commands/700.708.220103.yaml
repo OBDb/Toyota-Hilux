@@ -4,3 +4,7 @@ test_cases:
     HILUX_ENG_ODO_RAW: 26855
     HILUX_ENG_ODO_UNIT: KM
   response: '70807620103010068E7'
+- expected_values:
+    HILUX_ENG_ODO_RAW: 26877
+    HILUX_ENG_ODO_UNIT: KM
+  response: 70807620103010068FD
