@@ -30,3 +30,8 @@ test_cases:
   response: |-
     7081008621F77015600
     7082100000000000000
+- expected_values:
+    HILUX_IAT_B1S1: 63
+  response: |-
+    7081008621F77016700
+    7082100000000000000

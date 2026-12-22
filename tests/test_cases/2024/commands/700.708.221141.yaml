@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     HILUX_FUEL_RETURN_T: 51
   response: 708046211415B
+- expected_values:
+    HILUX_FUEL_RETURN_T: 81
+  response: '7080462114179'
+- expected_values:
+    HILUX_FUEL_RETURN_T: 82
+  response: 708046211417A
+- expected_values:
+    HILUX_FUEL_RETURN_T: 86
+  response: 708046211417E

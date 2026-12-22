@@ -20,3 +20,8 @@ test_cases:
   response: |-
     708100A621F7A010024
     7082100000000000000
+- expected_values:
+    HILUX_DPF_DIFF_P: 0.55
+  response: |-
+    708100A621F7A010037
+    7082100000000000000

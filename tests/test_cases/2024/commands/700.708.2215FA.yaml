@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     HILUX_ALT_DUTY_CYCLE: 39.02439
   response: 708056215FA1900
+- expected_values:
+    HILUX_ALT_DUTY_CYCLE: 42.14634
+  response: 708056215FA1B00

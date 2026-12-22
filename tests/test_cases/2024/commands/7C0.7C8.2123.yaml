@@ -4,5 +4,5 @@ test_cases:
     HILUX_COOLANT_T: 55
   response: 7C80361236E
 - expected_values:
-    HILUX_COOLANT_T: 71.5
-  response: 7C80361238F
+    HILUX_COOLANT_T: 87
+  response: 7C8036123AE
