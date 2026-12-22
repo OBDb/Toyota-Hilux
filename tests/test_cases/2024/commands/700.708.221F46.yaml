@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     HILUX_AMBIENT_T_700: 43
   response: 70804621F4653
+- expected_values:
+    HILUX_AMBIENT_T_700: 59
+  response: 70804621F4663
+- expected_values:
+    HILUX_AMBIENT_T_700: 60
+  response: 70804621F4664
+- expected_values:
+    HILUX_AMBIENT_T_700: 61
+  response: 70804621F4665

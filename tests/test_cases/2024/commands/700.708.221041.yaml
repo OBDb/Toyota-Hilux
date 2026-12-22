@@ -12,3 +12,7 @@ test_cases:
     HILUX_ECT_IGN: 58.125
     HILUX_ECT_INIT: 58.125
   response: 708056210419D9D
+- expected_values:
+    HILUX_ECT_IGN: 90.625
+    HILUX_ECT_INIT: 90.625
+  response: 70805621041D1D1

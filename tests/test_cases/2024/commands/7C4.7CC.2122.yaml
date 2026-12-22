@@ -4,8 +4,5 @@ test_cases:
     HILUX_AAT: 21.15
   response: 7CC0361227F
 - expected_values:
-    HILUX_AAT: 21.5
-  response: 7CC03612280
-- expected_values:
-    HILUX_AAT: 21.85
-  response: 7CC03612281
+    HILUX_AAT: 42.15
+  response: 7CC036122BB

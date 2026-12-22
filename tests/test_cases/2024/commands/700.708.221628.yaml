@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     HILUX_TRANS_FLUID_POST_T_3: 43.75
   response: 7080562162853C0
+- expected_values:
+    HILUX_TRANS_FLUID_POST_T_3: 78.75
+  response: 7080562162876C0

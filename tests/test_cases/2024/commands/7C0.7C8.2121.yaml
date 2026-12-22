@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     HILUX_VSS_7C0: 0
   response: 7C803612100
+- expected_values:
+    HILUX_VSS_7C0: 2
+  response: 7C803612102
+- expected_values:
+    HILUX_VSS_7C0: 15
+  response: 7C80361210F
+- expected_values:
+    HILUX_VSS_7C0: 16
+  response: 7C803612110
+- expected_values:
+    HILUX_VSS_7C0: 21
+  response: 7C803612115
+- expected_values:
+    HILUX_VSS_7C0: 35
+  response: 7C803612123
+- expected_values:
+    HILUX_VSS_7C0: 41
+  response: 7C803612129

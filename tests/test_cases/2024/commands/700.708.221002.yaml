@@ -7,5 +7,5 @@ test_cases:
     HILUX_12V_V: 13.4277
   response: 708056210022AF8
 - expected_values:
-    HILUX_12V_V: 13.46676
-  response: 708056210022B18
+    HILUX_12V_V: 13.44235
+  response: 708056210022B04
