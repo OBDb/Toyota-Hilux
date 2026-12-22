@@ -1,0 +1,32 @@
+command_id: 700.708.22113E
+test_cases:
+- expected_values:
+    HILUX_FUEL_T_1: 49
+    HILUX_FUEL_T_2: 49
+    HILUX_FUEL_T_3: 49
+    HILUX_FUEL_T_4: 48
+  response: '7080762113E59595958'
+- expected_values:
+    HILUX_FUEL_T_1: 49
+    HILUX_FUEL_T_2: 50
+    HILUX_FUEL_T_3: 49
+    HILUX_FUEL_T_4: 48
+  response: 7080762113E595A5958
+- expected_values:
+    HILUX_FUEL_T_1: 49
+    HILUX_FUEL_T_2: 51
+    HILUX_FUEL_T_3: 49
+    HILUX_FUEL_T_4: 48
+  response: 7080762113E595B5958
+- expected_values:
+    HILUX_FUEL_T_1: 51
+    HILUX_FUEL_T_2: 51
+    HILUX_FUEL_T_3: 49
+    HILUX_FUEL_T_4: 50
+  response: 7080762113E5B5B595A
+- expected_values:
+    HILUX_FUEL_T_1: 51
+    HILUX_FUEL_T_2: 53
+    HILUX_FUEL_T_3: 51
+    HILUX_FUEL_T_4: 50
+  response: 7080762113E5B5D5B5A

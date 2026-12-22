@@ -1,0 +1,23 @@
+command_id: 700.708.22112C
+test_cases:
+- expected_values:
+    HILUX_INJ_VOLUME_TGT: 9.43347
+  response: 7080562112C01E3
+- expected_values:
+    HILUX_INJ_VOLUME_TGT: 9.57019
+  response: 7080562112C01EA
+- expected_values:
+    HILUX_INJ_VOLUME_TGT: 9.60925
+  response: 7080562112C01EC
+- expected_values:
+    HILUX_INJ_VOLUME_TGT: 9.99987
+  response: 7080562112C0200
+- expected_values:
+    HILUX_INJ_VOLUME_TGT: 10.05846
+  response: 7080562112C0203
+- expected_values:
+    HILUX_INJ_VOLUME_TGT: 10.15612
+  response: 7080562112C0208
+- expected_values:
+    HILUX_INJ_VOLUME_TGT: 10.25378
+  response: 7080562112C020D

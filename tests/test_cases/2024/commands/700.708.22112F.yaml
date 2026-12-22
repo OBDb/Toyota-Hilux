@@ -1,0 +1,32 @@
+command_id: 700.708.22112F
+test_cases:
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 8.76123
+  response: 7080562112F81C1
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 9.73778
+  response: 7080562112F81F3
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 9.79637
+  response: 7080562112F81F6
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 9.99168
+  response: 7080562112F8200
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 10.30418
+  response: 7080562112F8210
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 10.32371
+  response: 7080562112F8211
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 10.34324
+  response: 7080562112F8212
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 10.42136
+  response: 7080562112F8216
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 10.44089
+  response: 7080562112F8217
+- expected_values:
+    HILUX_INJ_VOLUME_TOT: 10.51902
+  response: 7080562112F821B
