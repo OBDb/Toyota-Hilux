@@ -1,0 +1,32 @@
+command_id: 700.708.221F77
+test_cases:
+- expected_values:
+    HILUX_IAT_B1S1: 40
+  response: |-
+    7081008621F77015000
+    7082100000000000000
+- expected_values:
+    HILUX_IAT_B1S1: 41
+  response: |-
+    7081008621F77015100
+    7082100000000000000
+- expected_values:
+    HILUX_IAT_B1S1: 43
+  response: |-
+    7081008621F77015300
+    7082100000000000000
+- expected_values:
+    HILUX_IAT_B1S1: 44
+  response: |-
+    7081008621F77015400
+    7082100000000000000
+- expected_values:
+    HILUX_IAT_B1S1: 45
+  response: |-
+    7081008621F77015500
+    7082100000000000000
+- expected_values:
+    HILUX_IAT_B1S1: 46
+  response: |-
+    7081008621F77015600
+    7082100000000000000

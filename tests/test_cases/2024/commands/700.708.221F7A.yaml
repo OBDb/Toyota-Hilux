@@ -1,0 +1,22 @@
+command_id: 700.708.221F7A
+test_cases:
+- expected_values:
+    HILUX_DPF_DIFF_P: 0.2
+  response: |-
+    708100A621F7A010014
+    7082100000000000000
+- expected_values:
+    HILUX_DPF_DIFF_P: 0.23
+  response: |-
+    708100A621F7A010017
+    7082100000000000000
+- expected_values:
+    HILUX_DPF_DIFF_P: 0.3
+  response: |-
+    708100A621F7A01001E
+    7082100000000000000
+- expected_values:
+    HILUX_DPF_DIFF_P: 0.36
+  response: |-
+    708100A621F7A010024
+    7082100000000000000
