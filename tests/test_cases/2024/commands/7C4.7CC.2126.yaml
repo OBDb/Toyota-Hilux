@@ -1,8 +1,8 @@
 command_id: 7C4.7CC.2126
 test_cases:
 - expected_values:
-    HILUX_ECT: 25.8
-  response: 7CC03612646
+    HILUX_ECT: 17.05
+  response: 7CC0361262D
 - expected_values:
     HILUX_ECT: 89.15
   response: 7CC036126FB
