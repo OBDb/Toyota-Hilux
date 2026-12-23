@@ -1,14 +1,11 @@
 command_id: 700.708.221627
 test_cases:
 - expected_values:
-    HILUX_ATF_T_PAN_V3: 31.25
-  response: '708056216274740'
+    HILUX_ATF_T_PAN_V3: 20
+  response: 708056216273C00
 - expected_values:
-    HILUX_ATF_T_PAN_V3: 35
-  response: 708056216274B00
-- expected_values:
-    HILUX_ATF_T_PAN_V3: 36.875
-  response: 708056216274CE0
+    HILUX_ATF_T_PAN_V3: 26.875
+  response: '7080562162742E0'
 - expected_values:
     HILUX_ATF_T_PAN_V3: 88.125
   response: '708056216278020'
